@@ -5,7 +5,7 @@
 
 **One connected workspace for better animal care, smoother clinic operations, and clearer business control.**
 
-[**Open Live Application**](https://pauldeveloper73.github.io/vet-app/) · [Developer Portfolio](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/) · [Email](mailto:kisakyepaul73@gmail.com) · [WhatsApp](https://wa.me/256774185964)
+[**Open Live Application**](https://pauldeveloper73.github.io/vetprocare-website/) · [Developer Portfolio](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/) · [Email](mailto:kisakyepaul73@gmail.com) · [WhatsApp](https://wa.me/256774185964)
 
 </div>
 
@@ -28,7 +28,7 @@ VetProCare combines veterinary practice management, pharmacy FEFO inventory, poi
 ## Product preview
 
 <p align="center">
-  <a href="https://pauldeveloper73.github.io/vet-app/">
+  <a href="https://pauldeveloper73.github.io/vetprocare-website/">
     <strong>Visit the VetProCare live application →</strong>
   </a>
 </p>
@@ -283,7 +283,7 @@ Interested in evaluating VetProCare for a veterinary business, arranging a produ
 
 **Contact the developer to discuss your clinic's workflows, required modules, implementation scope, hosting environment, training, and support needs.**
 
-- **Live application:** [Open VetProCare](https://pauldeveloper73.github.io/vet-app/)
+- **Live application:** [Open VetProCare](https://pauldeveloper73.github.io/vetprocare-website/)
 - **Developer portfolio:** [Explore development projects](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/)
 - **Email:** [kisakyepaul73@gmail.com](mailto:kisakyepaul73@gmail.com)
 - **WhatsApp:** [Start a conversation](https://wa.me/256774185964)
@@ -305,7 +305,7 @@ Available for discussions about veterinary and business applications, website de
 
 **BUILT WITH PURPOSE. DEVELOPED WITH PRECISION. DESIGNED FOR REAL-WORLD VETERINARY OPERATIONS.**
 
-[Live Application](https://pauldeveloper73.github.io/vet-app/) · [Portfolio](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/) · [Email](mailto:kisakyepaul73@gmail.com) · [WhatsApp](https://wa.me/256774185964)
+[Live Application](https://pauldeveloper73.github.io/vetprocare-website/) · [Portfolio](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/) · [Email](mailto:kisakyepaul73@gmail.com) · [WhatsApp](https://wa.me/256774185964)
 
 © Kisakye Paul — Software Developer. All rights reserved.
 
